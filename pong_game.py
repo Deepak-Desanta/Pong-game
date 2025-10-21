@@ -120,4 +120,5 @@ while True:
     screen.blit(player2_text, (WIDTH*3//4, 20))
 
     pygame.display.flip()
-    clock.tick(120)
+    clock.tick(90)
+
